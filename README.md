@@ -177,7 +177,7 @@ My primary technical foundation centers on the **Java and Spring Ecosystem**, br
 ## 🤖 AI Driven Student Academic Tracking & Recommendation System
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Uharshith/ai-student-tracking-system/main/logo.png" width="220" alt="Academic System Logo"/>
+  <img src="https://raw.githubusercontent.com/Uharshith/ai-student-tracking-system/main/AI Academic Tracking System_spring.png" width="500" height 500 alt="Academic System Logo"/>
 </p>
 
 An intelligent, full-stack student lifecycle and performance management platform. Combines institutional tracking systems with analytical models to detect students at academic risk and suggest interventions.
@@ -196,7 +196,7 @@ An intelligent, full-stack student lifecycle and performance management platform
 ## 🛒 Digital Kart — Full-Stack E-Commerce Platform
 
 <p align="center">
-  <img src="images/logo.jpg" alt="Digital Kart" width="400"/>
+  <img src="images/logo.jpg" alt="Digital Kart" width="700" height="500"/>
 </p>
 
 A multi-tier e-commerce web application engineered to handle end-to-end shopping operations, from catalogue discovery to transactional checkout.
